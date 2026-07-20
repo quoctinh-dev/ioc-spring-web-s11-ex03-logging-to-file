@@ -1,0 +1,19 @@
+### Test trường hợp log INFO bình thường
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+  "name": "Văn Lâm",
+  "age": 30
+}
+
+### Test trường hợp cảnh báo log WARN (>120 tuổi)
+POST http://localhost:8080/api/patients
+Content-Type: application/json
+
+{
+  "name": "Tịnh",
+  "age": 125
+}
+### API HW2
+GET http://localhost:8080/api/patients/search

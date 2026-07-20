@@ -1,0 +1,17 @@
+2026-07-20 08:27:48.706 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-20 08:27:48.796 [restartedMain] INFO  i.s.p.PatientProjectApplication - Starting PatientProjectApplication using Java 17.0.17 with PID 12652 (D:\qt-personal-projects\ioc-spring-web_elearning\session11\ioc-spring-web-s11-ex03-logging-to-file\patient-project\target\classes started by DELL in D:\qt-personal-projects\ioc-spring-web_elearning\session11\ioc-spring-web-s11-ex03-logging-to-file\patient-project)
+2026-07-20 08:27:48.798 [restartedMain] INFO  i.s.p.PatientProjectApplication - No active profile set, falling back to 1 default profile: "default"
+2026-07-20 08:27:48.931 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-07-20 08:27:48.933 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-07-20 08:27:50.344 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-20 08:27:50.359 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-20 08:27:50.362 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-20 08:27:50.362 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-20 08:27:50.430 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1495 ms
+2026-07-20 08:27:50.867 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-20 08:27:50.890 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-20 08:27:50.898 [restartedMain] INFO  i.s.p.PatientProjectApplication - Started PatientProjectApplication in 2.922 seconds (process running for 3.912)
+2026-07-20 08:27:57.343 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-20 08:27:57.343 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-20 08:27:57.344 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-07-20 08:27:57.461 [http-nio-8080-exec-1] INFO  i.s.p.l.controller.PatientController - Tiếp nhận yêu cầu thêm bệnh nhân mới: Văn Lâm
